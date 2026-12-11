@@ -1,0 +1,1 @@
+import{a as e}from"./index-gxvlBIvy.js";var t=e;export{t as component};
